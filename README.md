@@ -10,7 +10,7 @@
 
   weirdos ↓↓
 
-[my main](https://github.com/veiledscholar) | [florens](https://github.com/domedcourt) [navi](https://github.com/Navistel) [jayus](https://github.com/jagayjayus) [ajax](https://github.com/fou11egacy) [tarta](https://github.com/D3ADPLATE) [mae](https://github.com/VividOldTale) [raine](https://github.com/calicozzy) [eternity](https://github.com/eternaliity) [haru](https://github.com/WanderersWife) [travis](https://github.com/battery-enthusiast) [brenden](https://github.com/hackettsquarry)
+[my main](https://github.com/veiledscholar) | [florens](https://github.com/domedcourt) [navi](https://github.com/Navistel) [jayus](https://github.com/jagayjayus) [cor](https://github.com/BLOODANDHORROR) [ajax](https://github.com/fou11egacy) [tarta](https://github.com/D3ADPLATE) [mae](https://github.com/VividOldTale) [raine](https://github.com/calicozzy) [eternity](https://github.com/eternaliity) [haru](https://github.com/WanderersWife) [travis](https://github.com/battery-enthusiast) [brenden](https://github.com/hackettsquarry)
 
 please listen to ace combat’s music it’s so good ong
 
